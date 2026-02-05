@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>Will you be my Valentine?</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              // 'Press Start 2P' is very wide/blocky, good for headers and buttons
+              cute: ['"Press Start 2P"', 'cursive'], 
+              heading: ['"Press Start 2P"', 'cursive'],
+              // 'VT323' is a terminal style pixel font, better for longer text
+              retro: ['"VT323"', 'monospace'],
+              sans: ['"VT323"', 'monospace'], // Default sans to pixel style
+            },
+            colors: {
+              pastelBlue: '#AEC6CF',
+              pastelPink: '#FFB7B2',
+              pastelPurple: '#C3B1E1',
+              pastelYellow: '#FDFD96',
+            },
+            animation: {
+              'float': 'float 6s ease-in-out infinite',
+              'float-delayed': 'float 6s ease-in-out 3s infinite',
+              'shake': 'shake 0.5s cubic-bezier(.36,.07,.19,.97) both',
+              'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'spin-slow': 'spin 12s linear infinite',
+              'typewriter': 'blink 1s step-end infinite',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-20px)' },
+              },
+              shake: {
+                '10%, 90%': { transform: 'translate3d(-4px, 0, 0)' },
+                '20%, 80%': { transform: 'translate3d(8px, 0, 0)' },
+                '30%, 50%, 70%': { transform: 'translate3d(-16px, 0, 0)' },
+                '40%, 60%': { transform: 'translate3d(16px, 0, 0)' },
+              },
+              blink: {
+                '0%, 100%': { opacity: '1' },
+                '50%': { opacity: '0' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        margin: 0;
+        overflow: hidden;
+        touch-action: none; /* Prevent scroll on mobile for game-like feel */
+        image-rendering: pixelated; /* Ensures pixel art scales cleanly */
+      }
+      .glass-shatter {
+        background: radial-gradient(circle, rgba(255,255,255,0) 0%, rgba(0,0,0,0.8) 100%);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

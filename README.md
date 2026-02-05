@@ -1,2 +1,5 @@
-# Valentines-Day-
-This is a small website for my GF on Valentine's Day
+# Valentine’s Day 💖
+
+An interactive Valentine proposal website with memes, chaos, and love.
+
+Made with HTML, CSS, and JavaScript.
